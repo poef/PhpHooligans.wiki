@@ -1,4 +1,6 @@
-### Fights
+### PHP Hooligans
+
+## Fights
 
 - [Fuzzy type comparisons rule!](fuzzytypesrule)
 - [Avoid inheritance like the plague!](avoidinheritance)
