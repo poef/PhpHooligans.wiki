@@ -1,4 +1,4 @@
-### PHP Hooligans
+# PHP Hooligans
 
 ## Fights
 
