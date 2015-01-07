@@ -1,1 +1,0 @@
-### Fuzzy type comparisons rule!
